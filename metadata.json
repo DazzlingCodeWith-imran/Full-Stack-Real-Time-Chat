@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Real-time messaging, group collaboration, media sharing, and WebRTC audio/video calling platform built with the MERN stack.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
